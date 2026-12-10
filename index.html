@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0d12" />
+    <meta name="description" content="Portfólio pessoal de Juliano — desenvolvimento de sistemas, interfaces e soluções digitais." />
+    <meta property="og:title" content="Juliano — Portfólio de Desenvolvimento" />
+    <meta property="og:description" content="Trajetória, tecnologias e projetos desenvolvidos no curso de Desenvolvimento de Sistemas." />
+    <meta property="og:type" content="website" />
+    <title>Juliano — Portfólio de Desenvolvimento</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header" id="topo">
+      <div class="container header-inner">
+        <a class="brand" href="#topo" aria-label="Voltar ao início">
+          <span class="brand-mark">JG</span>
+          <span class="brand-name">juliano<span>.dev</span></span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+          <a class="nav-link active" href="#sobre">Sobre</a>
+          <a class="nav-link" href="#projetos">Projetos</a>
+          <a class="nav-link" href="#trajetoria">Trajetória</a>
+          <a class="nav-link" href="#contato">Contato</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-button" id="theme-toggle" type="button" aria-label="Ativar tema claro" title="Alternar tema">
+            <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+            <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 15.3A8.5 8.5 0 0 1 8.7 3.3 8.5 8.5 0 1 0 20.7 15.3Z"></path></svg>
+          </button>
+          <button class="menu-button" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero section-grid" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Portfólio · Desenvolvimento de sistemas</p>
+            <h1 id="hero-title">Código com propósito,<br /><em>ideias em movimento.</em></h1>
+            <p class="hero-description">Sou estudante de Desenvolvimento de Sistemas e gosto de transformar problemas reais em produtos digitais claros, úteis e bem organizados.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projetos">Conhecer projetos <span>↗</span></a>
+              <a class="button button-ghost" href="#contato">Vamos conversar <span>→</span></a>
+            </div>
+            <div class="social-row" aria-label="Redes sociais">
+              <a href="https://github.com/juli4n0grass" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+              <a href="https://www.linkedin.com/in/juli4n0grass" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+              <a href="mailto:seuemail@exemplo.com">E-mail <span>↗</span></a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal reveal-delay" aria-label="Cartão de apresentação com código">
+            <div class="visual-glow"></div>
+            <div class="code-card">
+              <div class="code-card-top"><span class="window-dots"><i></i><i></i><i></i></span><span class="code-label">about-me.js</span><span class="code-status">● disponível</span></div>
+              <div class="code-body">
+                <span class="line-number">01</span><span class="code-line"><b class="code-keyword">const</b> <b class="code-name">juliano</b> = {</span>
+                <span class="line-number">02</span><span class="code-line indent"><span class="code-property">foco:</span> <span class="code-string">"soluções que funcionam"</span>,</span>
+                <span class="line-number">03</span><span class="code-line indent"><span class="code-property">stack:</span> [<span class="code-string">"Flutter"</span>, <span class="code-string">"Dart"</span>],</span>
+                <span class="line-number">04</span><span class="code-line indent"><span class="code-property">backend:</span> [<span class="code-string">"Supabase"</span>, <span class="code-string">"PostgreSQL"</span>],</span>
+                <span class="line-number">05</span><span class="code-line indent"><span class="code-property">aprendendo:</span> <span class="code-string">"todos os dias"</span>,</span>
+                <span class="line-number">06</span><span class="code-line">};</span>
+                <span class="line-number">07</span><span class="code-line"><span class="code-comment">// transformar, testar, melhorar.</span></span>
+              </div>
+              <div class="code-card-bottom"><span><span class="pulse"></span> aberto a oportunidades</span><span>⌘ K</span></div>
+            </div>
+            <div class="floating-badge badge-top"><span>✦</span> aprendendo na prática</div>
+            <div class="floating-badge badge-bottom"><span class="badge-icon">↗</span> 01 projeto em destaque</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="tech-ribbon" aria-label="Tecnologias conhecidas">
+        <div class="ribbon-track"><span>HTML</span><i>✦</i><span>CSS</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Flutter</span><i>✦</i><span>Dart</span><i>✦</i><span>Supabase</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Git</span><i>✦</i><span>HTML</span><i>✦</i><span>CSS</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Flutter</span><i>✦</i><span>Dart</span><i>✦</i><span>Supabase</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Git</span><i>✦</i></div>
+      </div>
+
+      <section class="section about-section" id="sobre" aria-labelledby="sobre-title">
+        <div class="container two-column">
+          <div class="section-intro reveal">
+            <p class="section-kicker">01 / sobre mim</p>
+            <h2 id="sobre-title">Desenvolver é<br /><span>entender primeiro.</span></h2>
+            <p class="section-lead">Minha jornada no curso tem sido feita de curiosidade, prática e projetos que aproximam tecnologia das necessidades do dia a dia.</p>
+            <a class="text-link" href="#trajetoria">Ver minha trajetória <span>↗</span></a>
+          </div>
+          <div class="about-content reveal reveal-delay">
+            <p>Sou estudante da área de Desenvolvimento de Sistemas, com interesse em criar aplicações que unam uma boa experiência de uso a uma base técnica confiável. Gosto especialmente de trabalhar na organização de dados, regras de negócio e interfaces que tornam processos mais simples.</p>
+            <p>Até aqui, venho construindo projetos com foco em sistemas de gestão, vendas, estoque e operações. O ERP Fliperamada TI foi um marco importante: uma experiência completa de análise, modelagem, desenvolvimento e apresentação de um produto.</p>
+            <div class="stats-row">
+              <div class="stat"><strong data-count="1">0</strong><span>projeto integrador</span></div>
+              <div class="stat"><strong data-count="14">0</strong><span>módulos planejados</span></div>
+              <div class="stat"><strong data-count="8">0</strong><span>tecnologias no stack</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills-section" aria-labelledby="skills-title">
+        <div class="container skills-layout">
+          <div class="skills-heading reveal"><p class="section-kicker">02 / ferramentas</p><h2 id="skills-title">Tecnologias que<br /><span>estão no caminho.</span></h2></div>
+          <div class="skills-cloud reveal reveal-delay" aria-label="Lista de tecnologias">
+            <span class="skill-chip skill-featured">Flutter <small>01</small></span>
+            <span class="skill-chip">Dart <small>02</small></span>
+            <span class="skill-chip">Supabase <small>03</small></span>
+            <span class="skill-chip">PostgreSQL <small>04</small></span>
+            <span class="skill-chip">JavaScript <small>05</small></span>
+            <span class="skill-chip">CSS <small>06</small></span>
+            <span class="skill-chip">HTML <small>07</small></span>
+            <span class="skill-chip">Git & GitHub <small>08</small></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projetos" aria-labelledby="projetos-title">
+        <div class="container">
+          <div class="section-heading-row reveal">
+            <div><p class="section-kicker">03 / projetos selecionados</p><h2 id="projetos-title">Feito, testado,<br /><span>aprendido.</span></h2></div>
+            <p class="heading-note">Uma seleção dos trabalhos e frentes de desenvolvimento construídos durante o curso.</p>
+          </div>
+
+          <article class="featured-project reveal">
+            <div class="featured-content">
+              <div class="project-number">01 <span>projeto em destaque</span></div>
+              <h3>ERP Fliperamada TI</h3>
+              <p class="featured-description">Sistema integrado para organizar vendas, estoque, caixa e máquinas de uma operação de fliperama. Um projeto completo, desenvolvido para transformar processos espalhados em uma única visão de gestão.</p>
+              <div class="tag-row"><span>Flutter</span><span>Dart</span><span>Supabase</span><span>PostgreSQL</span></div>
+              <div class="project-links"><a class="button button-light" href="https://github.com/juli4n0grass" target="_blank" rel="noreferrer">Ver no GitHub <span>↗</span></a><a class="text-link light-link" href="#contato">Solicitar demonstração <span>→</span></a></div>
+            </div>
+            <div class="dashboard-preview" aria-label="Prévia ilustrativa do painel do ERP">
+              <div class="dashboard-bar"><span class="dashboard-brand"><b>F</b> Fliperamada</span><span class="dashboard-user">Olá, Juliano <i>JG</i></span></div>
+              <div class="dashboard-content"><div class="dashboard-side"><span class="side-active">▦</span><span>⌁</span><span>◫</span><span>⌂</span><span>⚙</span></div><div class="dashboard-main"><div class="dashboard-title"><div><small>VISÃO GERAL</small><strong>Dashboard</strong></div><span class="date-pill">10 DEZ 2026</span></div><div class="metric-grid"><div class="metric-card"><small>VENDAS HOJE</small><strong>R$ 4.280</strong><em>+12,8% <span>↗</span></em></div><div class="metric-card"><small>ESTOQUE</small><strong>248 itens</strong><em class="warning">12 atenção</em></div></div><div class="chart-card"><div class="chart-head"><span>Movimentações</span><small>últimos 7 dias</small></div><div class="chart"><i style="height: 38%"></i><i style="height: 54%"></i><i style="height: 44%"></i><i style="height: 70%"></i><i style="height: 62%"></i><i style="height: 86%"></i><i class="chart-highlight" style="height: 78%"></i></div></div></div></div>
+            </div>
+          </article>
+
+          <div class="filter-row reveal" role="group" aria-label="Filtrar projetos">
+            <span class="filter-label">Explorar por</span>
+            <button class="filter-button active" type="button" data-filter="all">Todos <small>03</small></button>
+            <button class="filter-button" type="button" data-filter="sistemas">Sistemas <small>02</small></button>
+            <button class="filter-button" type="button" data-filter="dados">Dados & UX <small>01</small></button>
+          </div>
+
+          <div class="project-grid" id="project-grid">
+            <article class="project-card reveal" data-category="sistemas">
+              <div class="card-visual visual-purple"><span class="visual-label">PDV / VENDAS</span><div class="mini-window"><div class="mini-window-top"><i></i><i></i><i></i></div><div class="mini-lines"><b></b><b></b><b></b><b></b></div><div class="mini-total">R$ 1.240,00</div></div></div>
+              <div class="card-body"><div class="card-topline"><span>Sistema integrado</span><span>02 / 03</span></div><h3>Operação de vendas</h3><p>Fluxos de PDV, cancelamento, abertura de caixa e registro seguro de operações.</p><div class="card-footer"><span>Flutter · Supabase</span><a href="#contato" aria-label="Saiba mais sobre Operação de vendas">↗</a></div></div>
+            </article>
+            <article class="project-card reveal reveal-delay" data-category="sistemas">
+              <div class="card-visual visual-orange"><span class="visual-label">GESTÃO / CONTROLE</span><div class="inventory-visual"><div class="inventory-row"><span class="inventory-icon">▦</span><b>Produtos</b><em>248</em></div><div class="inventory-row"><span class="inventory-icon">⌁</span><b>Máquinas</b><em>32</em></div><div class="inventory-row"><span class="inventory-icon">◫</span><b>Relatórios</b><em>08</em></div></div></div>
+              <div class="card-body"><div class="card-topline"><span>Gestão operacional</span><span>03 / 03</span></div><h3>Estoque & máquinas</h3><p>Controle de produtos, entradas, saídas e histórico de manutenção das máquinas.</p><div class="card-footer"><span>Dart · PostgreSQL</span><a href="#contato" aria-label="Saiba mais sobre Estoque e máquinas">↗</a></div></div>
+            </article>
+            <article class="project-card reveal reveal-delay-2" data-category="dados">
+              <div class="card-visual visual-blue"><span class="visual-label">MODELAGEM / DADOS</span><div class="data-visual"><div class="data-node node-a">auth.users</div><div class="data-node node-b">colaboradores</div><div class="data-node node-c">vendas</div><div class="data-line line-a"></div><div class="data-line line-b"></div></div></div>
+              <div class="card-body"><div class="card-topline"><span>Arquitetura & segurança</span><span>extra</span></div><h3>Modelagem do ERP</h3><p>DER, regras de negócio, RLS, triggers e RPCs para manter os dados consistentes.</p><div class="card-footer"><span>Supabase · RLS</span><a href="#contato" aria-label="Saiba mais sobre Modelagem do ERP">↗</a></div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section journey-section" id="trajetoria" aria-labelledby="trajetoria-title">
+        <div class="container journey-layout">
+          <div class="journey-heading reveal"><p class="section-kicker">04 / trajetória</p><h2 id="trajetoria-title">Cada projeto<br /><span>deixa uma pista.</span></h2><p>A evolução acontece quando teoria encontra um problema concreto para resolver.</p></div>
+          <div class="timeline reveal reveal-delay">
+            <div class="timeline-item"><span class="timeline-index">01</span><div><small>base</small><h3>Primeiros passos</h3><p>HTML, CSS, JavaScript e a construção de páginas com estrutura, estilo e interação.</p></div></div>
+            <div class="timeline-item"><span class="timeline-index">02</span><div><small>produto</small><h3>Do layout ao sistema</h3><p>Interfaces e fluxos começaram a ganhar propósito: usuários, regras e processos reais.</p></div></div>
+            <div class="timeline-item active"><span class="timeline-index">03</span><div><small>momento atual</small><h3>ERP Fliperamada TI</h3><p>Um projeto integrador com análise, banco de dados, autenticação, permissões e módulos de gestão.</p></div></div>
+            <div class="timeline-item"><span class="timeline-index">04</span><div><small>próximo capítulo</small><h3>Continuar construindo</h3><p>Aprofundar arquitetura, experiência do usuário e boas práticas para produtos cada vez melhores.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contato" aria-labelledby="contato-title">
+        <div class="container contact-inner reveal">
+          <p class="section-kicker">05 / contato</p>
+          <h2 id="contato-title">Tem uma ideia?<br /><em>Vamos tirar do papel.</em></h2>
+          <p>Estou aberto a conversar sobre projetos, oportunidades e novas experiências para continuar evoluindo na área de tecnologia.</p>
+          <div class="contact-actions"><a class="button button-primary" href="mailto:seuemail@exemplo.com">Enviar um e-mail <span>↗</span></a><a class="button button-outline" href="https://github.com/juli4n0grass" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a class="button button-outline" href="https://www.linkedin.com/in/juli4n0grass" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a></div>
+          <p class="contact-note">Substitua os links acima pelos seus contatos antes de publicar.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner"><a class="brand" href="#topo"><span class="brand-mark">JG</span><span class="brand-name">juliano<span>.dev</span></span></a><p>Construído com HTML, CSS e JavaScript · <span id="current-year">2026</span></p><a class="back-top" href="#topo">voltar ao topo ↑</a></div>
+    </footer>
+  </body>
+</html>
